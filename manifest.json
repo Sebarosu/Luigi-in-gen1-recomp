@@ -1,0 +1,7 @@
+{
+  "id": "playable-luigi",
+  "name": "Playable Luigi",
+  "version": "1.0.0",
+  "entry": "main.lua",
+  "api": 2
+}
